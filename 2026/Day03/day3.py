@@ -54,6 +54,7 @@ def part2(input_list):
     ]
     
     def is_square(p):
+        # pythagoras theorem for every combination, sorted. then check if 4 first are same, and last is hyp
         d = sorted((a[0]-b[0])**2 + (a[1]-b[1])**2 for a, b in combinations(p, 2))
         return 0 < d[0] == d[3] and d[4] == d[5] == 2*d[0]
     
