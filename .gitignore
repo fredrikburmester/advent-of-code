@@ -116,3 +116,6 @@ dmypy.json
 # Pyre type checker
 .pyre/
 pyvenv.cfg
+
+# Advent of Code session cookie
+.aoc_session

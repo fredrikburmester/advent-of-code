@@ -21,15 +21,25 @@ Grids:
 
 Output:
     bcolors             ANSI colour codes
+
+`from utils.helpers import *` also brings in the usual stdlib suspects
+(heapq, math, re, Counter, defaultdict, deque, cache, combinations, ...).
 """
+import heapq
+import math
 import re
 import sys
 import time
-from collections import defaultdict
+from collections import Counter, defaultdict, deque
+from copy import deepcopy
+from functools import cache
+from itertools import combinations, permutations, product
 from pathlib import Path
 from typing import Callable, Iterable, Union
 
 __all__ = [
+    "heapq", "math", "re", "Counter", "defaultdict", "deque", "deepcopy",
+    "cache", "combinations", "permutations", "product",
     "run", "ints", "blocks", "grid", "grid_size",
     "DIRS4", "DIRS8", "adj4", "adj8", "in_bounds", "manhattan",
     "neighbours_4", "neighbours_8", "min_max_of_set",
